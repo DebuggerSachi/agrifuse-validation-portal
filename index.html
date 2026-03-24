@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriFuse Validation Portal | Proof & Research</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Animation CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> AgriFuse
+        </div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#problem">Problem</a>
+            <a href="#evidence">Evidence</a>
+            <a href="#research">Research</a>
+            <a href="#prototype">Prototype</a>
+        </div>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge">Innovation Validated</div>
+            <h1 class="hero-title">AgriFuse <span class="highlight">Validation Portal</span></h1>
+            <p class="hero-subtitle">
+                “A collection of real-world evidence, research, and proof supporting the Agrifuse solution.”
+            </p>
+            <a href="#problem" class="btn btn-primary" id="explore-btn">
+                Explore Validation <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="hero-graphics" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="1000">
+            <div class="glass-card mockup-card">
+                <i class="fa-solid fa-chart-line icon-large text-green"></i>
+                <h3>Data-Driven Agriculture</h3>
+                <p>Empowering farmers with AI</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Problem Evidence -->
+    <section id="problem" class="section bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2><i class="fa-solid fa-triangle-exclamation text-alert"></i> The Crisis</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="problem-grid">
+                <div class="problem-text" data-aos="fade-right">
+                    <p class="large-text">
+                        “Farmers face crop diseases, lack of real-time data, and poor decision support.”
+                    </p>
+                    <ul class="problem-list">
+                        <li><i class="fa-solid fa-xmark text-alert"></i> Unpredictable yield losses</li>
+                        <li><i class="fa-solid fa-xmark text-alert"></i> Inefficient resource allocation</li>
+                        <li><i class="fa-solid fa-xmark text-alert"></i> Lack of early disease detection</li>
+                    </ul>
+                </div>
+                <div class="problem-images">
+                    <img src="https://www.agrivi.com/wp-content/uploads/2021/05/Crop-Diseases-The-Nightmare-of-Every-Farmer-1200x565.jpeg"
+                        alt="Diseased Crop" class="img-main" data-aos="fade-left">
+                    <img src="https://sabrangindia.in/wp-content/uploads/2024/08/farmers.jpg" alt="Dry farmland"
+                        class="img-secondary" data-aos="fade-up" data-aos-delay="200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Real-World Evidence (Videos) -->
+    <section id="evidence" class="section">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2>Real-World Evidence</h2>
+                <div class="underline center"></div>
+                <p class="section-subtitle">“Real-world reports show severe crop losses due to diseases and lack of
+                    early detection.”</p>
+            </div>
+
+            <div class="video-grid">
+                <!-- DW News Embed Substitute (using iframe if possible, else cover) -->
+                <div class="video-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="video-wrapper">
+                        <!-- Direct link to DW video to ensure visibility, with a placeholder look -->
+                        <a href="https://www.dw.com/en/apple-farming-in-himachal-pradesh-fighting-fungal-disease/video-70337033"
+                            target="_blank" class="dw-placeholder">
+                            <div class="play-overlay">
+                                <i class="fa-brands fa-youtube play-icon"></i>
+                                <span>Watch on DW News</span>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=800&q=80"
+                                alt="DW Reporting">
+                        </a>
+                    </div>
+                    <div class="video-info">
+                        <h3>DW: Fighting Fungal Disease in Apple Farming</h3>
+                        <p>A ground report from Himachal Pradesh detailing the struggle with crop disease.</p>
+                    </div>
+                </div>
+
+                <!-- YouTube Embed -->
+                <div class="video-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/vjESCJO-vC4" title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>Impact of Crop Diseases</h3>
+                        <p>Video report showcasing the severe economic and supply chain impacts of untreated crop
+                            diseases.</p>
+                    </div>
+                </div>
+
+                <!-- NDTV Farmer Struggle -->
+                <div class="video-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="video-wrapper">
+                        <a href="https://videohighlight.com/v/6AzI9nEwptw" target="_blank" class="dw-placeholder">
+                            <div class="play-overlay">
+                                <i class="fa-solid fa-play play-icon" style="color: #FF5722;"></i>
+                                <span>NDTV: Farmer Struggles</span>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1595841696650-a4f5b75b50d1?auto=format&fit=crop&w=800&q=80"
+                                alt="Farmer Struggle">
+                        </a>
+                    </div>
+                    <div class="video-info">
+                        <h3>Farmer Struggles in Mandis</h3>
+                        <p>Real farmers struggle with selling crops in mandis and lack awareness about pricing and
+                            market demand.</p>
+                    </div>
+                </div>
+
+                <!-- NITI Aayog: Real Evidence -->
+                <div class="video-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="video-wrapper">
+                        <a href="https://frontiertech.niti.gov.in/story/85-iot-device-predicts-crop-diseases-before-they-spread/"
+                            target="_blank" class="dw-placeholder">
+                            <div class="play-overlay">
+                                <i class="fa-solid fa-file-lines play-icon" style="color: var(--primary);"></i>
+                                <span>NITI Aayog Report</span>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1592982537447-6f2da1c0d297?auto=format&fit=crop&w=800&q=80"
+                                alt="IoT Crop Disease">
+                        </a>
+                    </div>
+                    <div class="video-info">
+                        <h3>IoT & AI against Crop Disease</h3>
+                        <p>Farmers often detect crop diseases too late, leading to major losses. AI-based early
+                            detection systems are being developed to solve this issue.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Research Support & 5. Research Papers -->
+    <section id="research" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2>Supported by Science</h2>
+                <div class="underline center"></div>
+                <p class="section-subtitle">Academic foundations validating our approach.</p>
+            </div>
+
+            <!-- Institutions -->
+            <h3 class="subsection-title" data-aos="fade-up">Research Institutions</h3>
+            <div class="cards-grid institutions-grid mb-5">
+                <a href="https://scholar.google.com" target="_blank" class="info-card hover-lift" data-aos="zoom-in"
+                    data-aos-delay="50">
+                    <div class="card-icon"><i class="fa-brands fa-google"></i></div>
+                    <h4>Google Scholar</h4>
+                    <p>Vast academic repository of agritech research.</p>
+                </a>
+                <a href="https://icar.org.in" target="_blank" class="info-card hover-lift" data-aos="zoom-in"
+                    data-aos-delay="150">
+                    <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h4>ICAR</h4>
+                    <p>Indian Council of Agricultural Research guidelines.</p>
+                </a>
+                <a href="https://ieeexplore.ieee.org" target="_blank" class="info-card hover-lift" data-aos="zoom-in"
+                    data-aos-delay="250">
+                    <div class="card-icon"><i class="fa-brands fa-researchgate"></i></div>
+                    <h4>IEEE Xplore</h4>
+                    <p>Cutting-edge papers on AI in agriculture.</p>
+                </a>
+                <a href="https://earthdata.nasa.gov" target="_blank" class="info-card hover-lift" data-aos="zoom-in"
+                    data-aos-delay="350">
+                    <div class="card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h4>NASA Earth Data</h4>
+                    <p>Satellite imagery and climate datasets.</p>
+                </a>
+            </div>
+
+            <!-- Papers -->
+            <h3 class="subsection-title" data-aos="fade-up">Core Research Papers</h3>
+            <div class="papers-list" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://arxiv.org/abs/2507.22101" target="_blank" class="paper-row">
+                    <div class="paper-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="paper-content">
+                        <h4>AI Models for Crop Yield Prediction (ArXiv)</h4>
+                        <span class="paper-link">arxiv.org/abs/2507.22101</span>
+                    </div>
+                    <div class="paper-action"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+
+                <a href="https://www.mdpi.com/2227-9709/12/4/138" target="_blank" class="paper-row">
+                    <div class="paper-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div class="paper-content">
+                        <h4>Smart Agriculture and Disease Management (MDPI)</h4>
+                        <span class="paper-link">mdpi.com/2227-9709/12/4/138</span>
+                    </div>
+                    <div class="paper-action"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+
+                <a href="https://www.agriculturejournal.org/volume13number2/a-review-on-deep-learning-based-crop-disease-detection-and-fertilizer-recommendation-systems-for-smart-agriculture/"
+                    target="_blank" class="paper-row">
+                    <div class="paper-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <div class="paper-content">
+                        <h4>Deep Learning for Crop Disease Detection</h4>
+                        <span class="paper-link">agriculturejournal.org</span>
+                    </div>
+                    <div class="paper-action"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+
+                <a href="https://www.ijraset.com/research-paper/ai-for-crop-disease-detection" target="_blank"
+                    class="paper-row">
+                    <div class="paper-icon"><i class="fa-solid fa-robot"></i></div>
+                    <div class="paper-content">
+                        <h4>AI for Crop Disease Detection (IJRASET)</h4>
+                        <span class="paper-link">ijraset.com/research-paper</span>
+                    </div>
+                    <div class="paper-action"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+
+                <!-- Dataquest India -->
+                <a href="https://www.dqindia.com/smart-farming-iit-mandi-uses-ai-detect-disease-potato-crops/"
+                    target="_blank" class="paper-row" style="align-items: flex-start;">
+                    <div class="paper-icon"><i class="fa-solid fa-newspaper text-green"></i></div>
+                    <div class="paper-content">
+                        <h4>AI To Detect Crop Diseases (Dataquest)</h4>
+                        <p style="font-size: 0.9rem; margin-top: 4px; color: var(--text-muted); line-height: 1.4;">AI
+                            and smart farming technologies are already being used in India to detect crop diseases and
+                            improve productivity.</p>
+                        <span class="paper-link mt-1 d-block">dqindia.com</span>
+                    </div>
+                    <div class="paper-action"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Datasets & 7. Survey / Insights -->
+    <section id="insights" class="section">
+        <div class="container dual-col">
+            <!-- Datasets -->
+            <div class="dataset-col" data-aos="fade-right">
+                <h2><i class="fa-solid fa-database text-green"></i> Data Sources</h2>
+                <div class="underline"></div>
+                <p class="mb-3">Reliable datasets used to train models and validate market needs.</p>
+                <div class="dataset-links">
+                    <a href="https://data.gov.in" target="_blank" class="data-badge hover-lift">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/55/Emblem_of_India.svg" alt="Gov"
+                            class="badge-img">
+                        Data.gov.in
+                    </a>
+                    <a href="https://www.kaggle.com" target="_blank" class="data-badge hover-lift">
+                        <i class="fa-brands fa-kaggle data-icon custom-kaggle"></i>
+                        Kaggle
+                    </a>
+                    <a href="https://agris.fao.org" target="_blank" class="data-badge hover-lift">
+                        <i class="fa-solid fa-globe data-icon text-green"></i>
+                        AGRIS FAO
+                    </a>
+                </div>
+
+                <div class="mt-5">
+                    <h3 class="mb-3" data-aos="fade-up"><i class="fa-solid fa-chart-pie text-alert"></i> Market Evidence
+                    </h3>
+
+                    <div class="paper-row mb-3" style="padding: 1.25rem;" data-aos="fade-right">
+                        <div class="paper-content">
+                            <a href="https://m.economictimes.com/news/economy/agriculture/these-youtube-kisans-make-farming-easy/amp_articleshow/69809774.cms"
+                                target="_blank">
+                                <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;"><i
+                                        class="fa-solid fa-arrow-up-right-from-square text-muted"
+                                        style="font-size: 0.8em; margin-right: 5px;"></i> Digital Divide & Adoption</h4>
+                            </a>
+                            <p style="font-size: 0.95rem; line-height: 1.5;">Farmers are increasingly turning to digital
+                                platforms, but a large gap still exists in access to proper tools and information.</p>
+                        </div>
+                    </div>
+
+                    <div class="paper-row" style="padding: 1.25rem;" data-aos="fade-right" data-aos-delay="100">
+                        <div class="paper-content">
+                            <div style="display:flex; gap: 10px; margin-bottom: 10px; flex-wrap: wrap;">
+                                <a href="https://www.livemint.com/economy/india-farmers-agrarian-distress-minimum-support-price-msp-agricultural-economy-monsoon-grains-pulses-oilseeds-11765508045260.html"
+                                    target="_blank" class="badge badge-outline"
+                                    style="margin-bottom:0; color:var(--primary-dark); border-color:var(--primary-light); background:var(--bg-main);"><i
+                                        class="fa-solid fa-link"></i> Mint</a>
+                                <a href="https://frontiertech.niti.gov.in/story/from-guesswork-to-guarantees-ai-driven-quality-control-in-indian-agriculture/"
+                                    target="_blank" class="badge badge-outline"
+                                    style="margin-bottom:0; color:var(--primary-dark); border-color:var(--primary-light); background:var(--bg-main);"><i
+                                        class="fa-solid fa-link"></i> NITI Aayog</a>
+                            </div>
+                            <h4 style="color: var(--primary-dark); margin-bottom: 0.5rem;">Demand for Tech Solutions
+                            </h4>
+                            <p style="font-size: 0.95rem; line-height: 1.5;">The growing agrarian distress and demand
+                                for AI-driven solutions show a strong need for platforms like Agrifuse.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Insights -->
+            <div class="insights-col glass-card" data-aos="fade-left">
+                <h3>Key Survey Insights</h3>
+                <div class="insight-item">
+                    <div class="insight-label">
+                        <span>Lack Market Awareness</span>
+                        <span class="insight-percent text-alert-dark">70%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-fill fill-alert" data-width="70%"></div>
+                    </div>
+                </div>
+
+                <div class="insight-item">
+                    <div class="insight-label">
+                        <span>Crop Diseases as Major Issue</span>
+                        <span class="insight-percent text-danger">85%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-fill fill-danger" data-width="85%"></div>
+                    </div>
+                </div>
+
+                <div class="insight-item">
+                    <div class="insight-label">
+                        <span>Desire Tech Assistance</span>
+                        <span class="insight-percent text-green">92%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-fill fill-success" data-width="92%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Prototype Proof -->
+    <section id="prototype" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <h2>Prototype Proof</h2>
+                <div class="underline center"></div>
+                <p class="section-subtitle">Visuals showcasing the functional components of our solution.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/media__1774368520673.png"
+                        alt="Agrifuse Modules Prototype">
+                    <div class="gallery-overlay">
+                        <h4>Unified Platform</h4>
+                        <p>Access all farming modules in one place</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/media__1774368534736.jpg"
+                        alt="AI Detection Prototype">
+                    <div class="gallery-overlay">
+                        <h4>AI Leaf Detection</h4>
+                        <p>Real-time computer vision analysis</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/media__1774368528531.png"
+                        alt="Dashboard Module">
+                    <div class="gallery-overlay">
+                        <h4>Intelligent Dashboard</h4>
+                        <p>Live weather, Mandi prices & alerts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Conclusion -->
+    <section id="conclusion" class="section conclusion-section">
+        <div class="container text-center" data-aos="fade-up">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <h2 class="conclusion-text">
+                “The above evidence clearly validates the need for Agrifuse as a unified digital farming platform.”
+            </h2>
+            <div class="conclusion-highlight"></div>
+            <a href="#hero" class="btn btn-outline-white mt-4">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-leaf text-green"></i> AgriFuse Validation Portal
+            </div>
+            <div class="footer-tagline">
+                <span class="badge badge-outline">Built for Hackathon Validation</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 AgriFuse. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- AOS Animation JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
